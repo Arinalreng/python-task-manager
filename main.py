@@ -81,7 +81,7 @@ def main() -> None:
         elif choice == "4":
             delete_task(tasks)
         elif choice == "5":
-            print("До свидания!")
+            print("До свидания! Спасибо за использование менеджера задач.")
             break
         else:
             print("Неверный пункт меню. Попробуйте снова.")
