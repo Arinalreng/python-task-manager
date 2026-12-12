@@ -58,7 +58,7 @@ def mark_done(tasks: list[Task]) -> None:
         mark_done_logic(tasks, task_id)
         print("Статус обновлен.")
     except ValueError:
-        print("Ошибка: введите число или задача не найдена.")
+        print("Ошибка: номер задачи должен быть целым числом.Попробуйте снова")
 
 def delete_task(tasks: list[Task]) -> None:
     try:
@@ -66,7 +66,7 @@ def delete_task(tasks: list[Task]) -> None:
         delete_task_logic(tasks, task_id)
         print("Задача удалена.")
     except ValueError:
-        print("Ошибка: введите число или задача не найдена.")
+        print("Ошибка: номер задачи должен быть целым числом.Попробуйте снова.")
 
 def main() -> None:
     tasks: list[Task] = []
