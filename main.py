@@ -29,7 +29,7 @@ def mark_done_logic(tasks: list, task_id: int) -> None:
 
 # --- ФУНКЦИИ ДЛЯ РАБОТЫ В КОНСОЛИ ---
 def show_menu() -> None:
-    print("\n--- МЕНЕДЖЕР ЗАДАЧ ---")
+    print("\n=== МЕНЕДЖЕР ЗАДАЧ ---")
     print("1. Добавить задачу")
     print("2. Просмотреть задачи")
     print("3. Отметить выполненной")
