@@ -34,7 +34,8 @@ def show_menu() -> None:
     print("2. Просмотреть задачи")
     print("3. Отметить выполненной")
     print("4. Удалить задачу")
-    print("5. Выход")
+    print("5. Помощь")
+    print("6. Выход")
 
 def add_task(tasks: list[Task]) -> None:
     name = input("Введите название задачи: ")
@@ -81,6 +82,8 @@ def main() -> None:
         elif choice == "4":
             delete_task(tasks)
         elif choice == "5":
+            show_help()
+        elif choice == "6":
             print("До свидания! Спасибо за использование менеджера задач.")
             break
         else:
