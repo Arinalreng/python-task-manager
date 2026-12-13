@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager - Тест</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f4; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        button { padding: 10px 20px; background-color: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #218838; }
+        #result { margin-top: 20px; font-weight: bold; color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Консольный менеджер задач</h1>
+        <p>Это учебная страница для проверки работы DevTools.</p>
+        <h3>Возможности программы:</h3>
+        <ul>
+            <li>Добавление задачи</li>
+            <li>Просмотр задач</li>
+            <li>Отметка о выполнении</li>
+            <li>Удаление задачи</li>
+            <li>Справка</li>
+        </ul>
+        <button id="checkBtn">Проверить соединение</button>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        document.getElementById('checkBtn').addEventListener('click', function() {
+            fetch('data.json')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('result').innerText = 'Статус: ' + data.status + '. Сообщение: ' + data.message;
+                })
+                .catch(error => {
+                    document.getElementById('result').innerText = 'Ошибка загрузки данных!';
+                    console.error(error);
+                });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
