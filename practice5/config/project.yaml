@@ -1,0 +1,10 @@
+name: Task Manager
+version: "1.0"
+developer: Arina
+features:
+  - add
+  - list
+  - mark_done
+  - delete
+  - help
+debug: false
